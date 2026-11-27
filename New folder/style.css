@@ -1,0 +1,18 @@
+h1{
+    color:aqua
+}
+body{
+    background-color: black;
+}
+#p1{
+    color:beige
+}
+#p2{
+    color:hsl(231, 51%, 25%)
+}
+#p4{
+    color:#cb801d
+}
+#p3{
+    color:rgb(234, 18, 18)
+}

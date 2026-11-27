@@ -1,0 +1,9 @@
+h1{
+    border-style:solid;
+    border-color:lightblue;
+    border-width:5px;
+    border-radius: 5px;
+}
+#box1{
+    box-shadow: border-box;
+}
